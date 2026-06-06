@@ -1,0 +1,15 @@
+# logs & runtime
+*.log
+/logs/
+
+# uploaded user files
+/uploads/
+
+# local DB override (ถ้าสร้างไฟล์ตั้งค่าเฉพาะเครื่อง)
+config/db.local.php
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

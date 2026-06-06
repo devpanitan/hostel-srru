@@ -1,0 +1,138 @@
+/* ============================================================
+   ธีม "University Clean" — ระบบจัดการหอพัก ม.ราชภัฏสุรินทร์
+   โทนน้ำเงินกรมท่า + ขาว · ฟอนต์ Sarabun · เมนู sidebar
+   ============================================================ */
+
+:root {
+  --navy:        #1a3a6b;
+  --navy-dark:   #142d54;
+  --navy-soft:   #2a4f8a;
+  --gold:        #c9a227;
+  --bg:          #f4f6fa;
+  --ink:         #233044;
+  --muted:       #7a869a;
+  --line:        #e3e8f0;
+  --sidebar-w:   234px;
+}
+
+* { font-family: 'Sarabun', system-ui, sans-serif; }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+/* ---------- override Bootstrap primary → navy ---------- */
+.btn-primary {
+  --bs-btn-bg: var(--navy);
+  --bs-btn-border-color: var(--navy);
+  --bs-btn-hover-bg: var(--navy-dark);
+  --bs-btn-hover-border-color: var(--navy-dark);
+  --bs-btn-active-bg: var(--navy-dark);
+}
+.btn-success { --bs-btn-bg:#2e7d32; --bs-btn-border-color:#2e7d32; --bs-btn-hover-bg:#256528; --bs-btn-hover-border-color:#256528; }
+.text-primary { color: var(--navy) !important; }
+.bg-primary   { background-color: var(--navy) !important; }
+a { color: var(--navy); }
+a:hover { color: var(--navy-dark); }
+
+/* ---------- layout: sidebar + main ---------- */
+.app-shell { min-height: 100vh; }
+
+.app-sidebar {
+  width: var(--sidebar-w);
+  background: linear-gradient(180deg, var(--navy), var(--navy-dark));
+  color: #fff;
+  padding: 0;
+}
+.app-sidebar .brand {
+  padding: 18px 18px 16px;
+  border-bottom: 1px solid rgba(255,255,255,.12);
+}
+.app-sidebar .brand b { font-size: 15px; letter-spacing:.2px; }
+.app-sidebar .brand small { color: rgba(255,255,255,.65); font-size: 11px; }
+
+.app-nav { padding: 12px 10px; }
+.app-nav a {
+  display: flex; align-items: center; gap: 11px;
+  color: rgba(255,255,255,.82);
+  text-decoration: none;
+  padding: 10px 13px;
+  border-radius: 9px;
+  font-size: 14.5px;
+  margin-bottom: 3px;
+  transition: background .15s, color .15s;
+}
+.app-nav a i { width: 18px; text-align: center; font-size: 15px; opacity:.9; }
+.app-nav a:hover { background: rgba(255,255,255,.10); color:#fff; }
+.app-nav a.active {
+  background: rgba(255,255,255,.15);
+  color: #fff;
+  font-weight: 600;
+  box-shadow: inset 3px 0 0 var(--gold);
+}
+
+/* ---------- topbar ---------- */
+.app-topbar {
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+  padding: 12px 22px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.app-topbar .who { color: var(--ink); font-size: 14px; }
+.app-topbar .who .role-pill {
+  background: #eaf0fa; color: var(--navy);
+  font-size: 11px; padding: 2px 9px; border-radius: 20px; margin-left: 6px;
+}
+.app-main { padding: 24px; }
+.app-main h4 { color: var(--navy); font-weight: 700; }
+
+/* ---------- cards ---------- */
+.card {
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  box-shadow: 0 1px 2px rgba(20,45,84,.04);
+}
+.card.text-bg-light { background:#fff !important; }
+.menu-card { transition: transform .12s, box-shadow .12s, border-color .12s; }
+.menu-card:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(26,58,107,.12); border-color:#cdd8ea; }
+.menu-card .ic {
+  width: 42px; height: 42px; border-radius: 10px;
+  background: #eaf0fa; color: var(--navy);
+  display:flex; align-items:center; justify-content:center; font-size:19px; margin-bottom:10px;
+}
+
+/* stat cards on report page */
+.stat-card .num { font-weight: 800; }
+
+/* ---------- tables ---------- */
+.table { --bs-table-bg: #fff; border-color: var(--line); }
+.table > thead { background: #f4f6fa; }
+.table > thead th { color: var(--navy); font-weight: 600; border-color: var(--line); }
+
+/* ---------- badges tuned ---------- */
+.badge { font-weight: 600; }
+
+/* ---------- login page ---------- */
+.login-wrap {
+  min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, var(--navy), var(--navy-dark));
+  padding: 20px;
+}
+.login-card {
+  width: 100%; max-width: 410px; background: #fff;
+  border-radius: 14px; box-shadow: 0 20px 50px rgba(0,0,0,.25); overflow: hidden;
+}
+.login-card .head {
+  background: var(--navy); color:#fff; text-align:center; padding: 26px 20px 22px;
+}
+.login-card .head .logo {
+  width: 54px; height: 54px; border-radius: 50%; background: rgba(255,255,255,.14);
+  display:flex; align-items:center; justify-content:center; font-size: 26px; margin: 0 auto 10px;
+}
+.login-card .body { padding: 24px; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 767.98px){
+  .app-main { padding: 16px; }
+}
