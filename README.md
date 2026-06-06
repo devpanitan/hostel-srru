@@ -73,12 +73,15 @@ hostel/
 ---
 
 ## 📸 ภาพตัวอย่าง (Screenshots)
-> วางรูปหลังอัปขึ้น GitHub แล้ว (สร้างโฟลเดอร์ `screenshots/` แล้วอ้างอิงแบบ `![login](screenshots/login.png)`)
+> วางไฟล์รูปในโฟลเดอร์ `screenshots/` โดยตั้งชื่อตามนี้ แล้วรูปจะแสดงอัตโนมัติ
 
-- หน้าเข้าสู่ระบบ
-- แดชบอร์ดแอดมิน (ตัวเลขสด)
-- หน้ารายงาน + กราฟ
-- ใบเสร็จ
+| หน้าเข้าสู่ระบบ | แดชบอร์ดแอดมิน (ตัวเลขสด) |
+|:---:|:---:|
+| ![login](screenshots/login.png) | ![dashboard](screenshots/dashboard.png) |
+
+| รายงาน + กราฟ | ใบเสร็จ |
+|:---:|:---:|
+| ![report](screenshots/report.png) | ![receipt](screenshots/receipt.png) |
 
 ## 🛠 เทคโนโลยี
 PHP · MySQL/MariaDB (PDO) · Bootstrap 5 · Bootstrap Icons · Chart.js
@@ -101,4 +104,10 @@ git clone https://github.com/<username>/hostel-srru.git
 
 ## 🙏 เครดิต
 พัฒนาเป็นกรณีศึกษาระบบจัดการหอพักนักศึกษา มหาวิทยาลัยราชภัฏสุรินทร์
-> ⚠️ โปรเจกต์นี้ต่อยอดจากปริญญานิพนธ์ — โปรดขออนุญาตเจ้าของผลงานต้นฉบับก่อนเผยแพร่สาธารณะ และให้เครดิตผู้จัดทำเดิม
+สาขาวิชาวิทยาการคอมพิวเตอร์ คณะวิทยาศาสตร์และเทคโนโลยี
+
+**เจ้าของผลงานต้นฉบับ (ปริญญานิพนธ์):**
+- สงกรานต์ ไวยเนตร์ — [Facebook](https://www.facebook.com/sngkrant.wiy.netr)
+- เจษฎา วรนุช — [Facebook](https://www.facebook.com/jetsada.woranut)
+
+ขอบคุณสำหรับการอนุญาตให้นำมาต่อยอดและเผยแพร่เป็นผลงานตัวอย่าง
